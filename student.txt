@@ -1,0 +1,7 @@
+101|Milon Mia|Ten|Science|0123456678
+102|Junia Rahman|Eleven|Science|0123546854
+103|Ayesha Khatun|Twelve|Science|0123456547
+104|Asfiya Jan|Nine|Science|01234566547
+105|Safian Ahmed|Eight|Apple|0123458549
+106|Samim Khondokar|Ten|Science|01787768214
+107|Sumon Reza|B Sc.|CSE|012345698
